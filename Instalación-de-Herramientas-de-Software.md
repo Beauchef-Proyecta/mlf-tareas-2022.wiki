@@ -93,7 +93,7 @@ Primero, elige una carpeta cualquiera en tu computador, donde quieras guardar tu
 Luego, haz click derecho y usa la opción `Git Bash Here` ... se abrirá una consola de comandos colorida apuntando en esta carpeta. Una vez abierta, copia lo siguiente, pégalo en la terminal y dale `Enter` 
 
 ```bash
-git clone  
+git clone https://github.com/Beauchef-Proyecta/mlf-tareas-2022.git
 ```
 
 ## 5. Configurar un ambiente en PyCharm
